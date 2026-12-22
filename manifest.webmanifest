@@ -1,0 +1,19 @@
+{
+  "name": "Ma petite route",
+  "short_name": "Petite route",
+  "lang": "fr",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#7fc97a",
+  "theme_color": "#7fc97a",
+  "icons": [
+    {
+      "src": "icone.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "id": "./",
+  "scope": "./",
+  "orientation": "portrait"
+}
